@@ -14,7 +14,7 @@ mean shipping a GitHub token inside every copy of Capito.
 | Windows | [Capito-Setup.exe](https://github.com/vitthalg17/capito-releases/releases/latest/download/Capito-Setup.exe) |
 | macOS (Apple silicon) | [Capito-arm64.dmg](https://github.com/vitthalg17/capito-releases/releases/latest/download/Capito-arm64.dmg) |
 | macOS (Intel) | [Capito-x64.dmg](https://github.com/vitthalg17/capito-releases/releases/latest/download/Capito-x64.dmg) |
-| Linux | [Capito-x64.AppImage](https://github.com/vitthalg17/capito-releases/releases/latest/download/Capito-x64.AppImage) |
+| Linux | [Capito-x86_64.AppImage](https://github.com/vitthalg17/capito-releases/releases/latest/download/Capito-x86_64.AppImage) |
 
 Those links are stable across versions — the artifacts are named without the
 version number, so the download button on the site never needs updating.
@@ -25,6 +25,6 @@ Capito updates itself. It checks a few times a day, downloads in the
 background, and applies the update the next time you quit — a recording is
 never interrupted, and it will not use your bandwidth while one is running.
 
-Nothing is code-signed yet, so Windows shows a SmartScreen warning on first
-install (More info → Run anyway) and macOS will refuse the `.dmg` until it is
-signed and notarised.
+The Mac app is signed and notarised by Apple, so it opens normally on macOS 12
+or later. The Windows installer is not code-signed yet, so Windows shows a
+SmartScreen warning on first install (More info → Run anyway).
